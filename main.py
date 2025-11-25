@@ -30,7 +30,7 @@ TRANSCRIBE_FUNCTIONS = {
 
 @app.get("/")
 async def root():
-    return {"message": "Welcome to Call Analyzer for Diallo by Qlink"}
+    return {"message": "Welcome to Call Analyzer for Geetanjali by Qlink"}
 
 @app.get("/ping")
 def ping():
