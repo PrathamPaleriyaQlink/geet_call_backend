@@ -34,7 +34,7 @@ OUTPUT FORMAT
 - Improvements (3 points): Three things the agent should improve.
 - Marked_transcript: Highlight problematic lines using [Issue: ...].
 - Summary (2-3 sentences): A super-short and clear explanation of the call flow and outcome.
-- Total_Score (0-60)
+- Total_Score (0-10)
 - Call Label: (Good/Bad) call
 
 - Individual_Scores:

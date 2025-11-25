@@ -53,7 +53,7 @@ def get_call_analysis(transcribe: str):
 
                             "Summary": { "type": "string" },
 
-                            "Total_Score": { "type": "integer", "minimum": 0, "maximum": 60 },
+                            "Total_Score": { "type": "integer", "minimum": 0, "maximum": 10 },
 
                             "Call_Label": { 
                                 "type": "string",
